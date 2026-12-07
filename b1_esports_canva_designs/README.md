@@ -10,4 +10,4 @@
 ![Result](Results.png)
 
 3. Live Stream Thumbnail
-![Thumbnail](Thumnail.png)
+![Thumbnail](Thumbnail.png)
