@@ -10,4 +10,4 @@
 ![Result](Results.png)
 
 3. Live Stream Thumbnail
-![Thumbnail](Day 3 Grand Final Thumnail.png)
+![Thumbnail](Thumnail.png)
